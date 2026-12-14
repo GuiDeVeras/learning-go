@@ -1,4 +1,4 @@
-#Exercise 02
+# Exercise 02
 
 Use `var` to declare three variables. They should have package-level scope. Don't assign values to these variables. Use the following identifiers and types to them
 
