@@ -1,3 +1,3 @@
 # Exercise 05
 
-- Create a program that show the functioning of `if`
+- Print the remainder of the division by 4 of every number between 10 and 100.
