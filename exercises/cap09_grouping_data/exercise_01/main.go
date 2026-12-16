@@ -12,6 +12,10 @@ func main() {
 		array[i] = i;
 	}
 	
-	fmt.Println(array);
+	for _, v := range array {
+		fmt.Printf ("%d ", v);
+	}
+	
+	fmt.Printf("\n%T\n", array);
 
 }
