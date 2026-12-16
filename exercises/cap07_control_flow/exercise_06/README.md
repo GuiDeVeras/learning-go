@@ -1,3 +1,3 @@
 # Exercise 06
 
-- Create a program that show the functioning of `if`
+- Create a program that show the functioning of `if` `else`
